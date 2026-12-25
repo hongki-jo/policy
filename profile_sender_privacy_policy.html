@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>무료 명함 자동전송 개인정보처리방침 | Gratis Auto Business Card Privacy Policy</title>
+  <title>명함 자동전송 - 자동화 개인정보처리방침 | Auto Business Card: Automation Privacy Policy</title>
   <link rel="canonical" href="https://hongki-jo.github.io/policy/profile_sender_privacy_policy.html">
   <style>
     :root { color-scheme: light; color: #17202b; background: #fff; }
@@ -27,83 +27,205 @@
   </nav>
 
   <section id="ko" lang="ko" aria-labelledby="ko-title">
-    <h1 id="ko-title">무료 명함 자동전송 개인정보처리방침</h1>
-    <p class="meta">Android 앱 · <code>com.joara.profilesender</code><br>
-    개발자 이은진 (eunjin.lee) · 시행일 <time datetime="2026-11-20">2026년 11월 20일</time></p>
-    <p>이 앱은 이용자가 정한 조건에 맞는 전화나 문자 뒤에 이용자의 명함을 보낼 수 있도록 돕습니다. 앱에는 회원 가입이나 로그인이 없으며, 앱 기능에 쓰는 프로필, 통화·문자 정보, 연락처 조회 결과와 전송 기록은 개발자 서버로 전송하지 않습니다.</p>
+    <h1 id="ko-title">명함 자동전송 - 자동화 개인정보처리방침</h1>
+    <p class="meta">개발자 이은진 (eunjin.lee) · 시행일 <time datetime="2026-12-25">2026년 12월 25일</time><br>
+    Android · <code>com.joara.profilesender</code></p>
+    <p>명함 자동전송 - 자동화(이하 '앱')는 통화나 문자 뒤에 이용자의 명함을 문자로 보내고, 이용자가 만든 자동화 규칙에 따라 다시 전화 일정 등록, 연락처 저장, 방해 금지, 수신차단을 실행하는 Android 앱입니다. 이 방침은 앱이 어떤 정보에 접근하고, 어디에 보관하며, 무엇을 기기 밖으로 보내는지 설명합니다. 앱에는 회원 가입이나 로그인이 없고, 개발자가 운영하는 서버도 없습니다.</p>
 
-    <h2>1. 기기에서 처리하는 정보와 목적</h2>
+    <h2>요약</h2>
     <ul>
-      <li><strong>프로필과 명함.</strong> 이름, 회사, 직함, 전화번호, 이메일, 웹사이트, 주소, 링크, 소개 문구와 이용자가 선택한 사진으로 프로필과 명함을 만들고 저장합니다. 명함 이미지와 연락처 파일(vCard)을 만들 수 있습니다.</li>
-      <li><strong>전화와 통화 기록.</strong> 전화 권한으로 통화 종료와 SIM을 확인하고, 통화 기록 권한으로 방금 끝난 통화의 상대 번호, 통화 종류와 시간을 확인합니다. 전송 조건을 판단하는 데 쓰며 기기의 통화 기록 전체를 복사하지 않습니다. 일부 기기에서는 긴 문자와 MMS를 보내는 데도 전화 권한이 필요합니다.</li>
-      <li><strong>받은 문자.</strong> 문자 받기 권한을 허용하고 문자 수신 전송을 켜면, 받은 문자의 발신 번호와 내용을 확인해 전송 조건과 설정된 키워드를 평가합니다. 문자 본문은 처리 후 저장하거나 외부에 전송하지 않습니다.</li>
-      <li><strong>연락처.</strong> 연락처 권한이 있으면 상대 번호가 저장된 번호인지 번호별로 확인하고 이름을 표시합니다. 이용자가 전송 제외 번호를 추가할 때는 선택한 연락처의 번호를 저장할 수 있습니다.</li>
-      <li><strong>전송 기록과 설정.</strong> 상대 번호, 조회된 이름, 전화·문자의 종류, 전송할 문구, 시각, SIM, 통화 시간과 전송 상태·사유를 기기에 기록합니다. 중복 전송을 제한하기 위해 보낸 번호와 마지막 전송 시각, 전송 방식을 따로 보관합니다. 전송 조건, 제외 번호와 문구 등 이용자의 설정도 기기에 보관합니다.</li>
+      <li>통화 정보, 받은 문자, 연락처, 내 프로필, 전송 기록, 자동화 설정은 기기 안에서 처리하고 보관하며 개발자에게 보내지 않습니다.</li>
+      <li>명함은 이용자가 정한 조건에 맞는 상대에게 이동통신사를 거쳐 SMS/MMS로 전송되거나, 이용자가 고른 메시지 앱으로 전송됩니다. 기본 전송 방식은 이용자가 확인한 뒤 보내는 '확인 후 전송'입니다(3절).</li>
+      <li>'다시 전화 일정'과 '연락처 저장'이 만든 일정과 연락처는 휴대전화의 캘린더와 연락처에 저장됩니다. 그 캘린더나 연락처가 Google 같은 온라인 계정과 연결돼 있으면 휴대전화가 그 계정에 동기화할 수 있으며, 개발자는 이 정보를 받지 않습니다(4절).</li>
+      <li>명함 전송, 계정 동기화, 이용자가 직접 저장하는 백업 파일(5절)을 빼면, 기기 밖으로 나가는 정보는 광고(Google AdMob)와 Google Play 결제·앱 평가에 필요한 정보뿐입니다. 전화번호, 통화 기록, 문자 내용, 연락처, 캘린더, 명함 내용은 광고 SDK에 제공하지 않습니다(4절).</li>
     </ul>
 
-    <h2>2. 명함 전송</h2>
-    <p>문자 보내기 권한은 이용자가 설정한 문구와 선택한 명함 이미지, 연락처 파일 또는 사진을 상대 번호로 SMS/MMS 전송하는 데 사용합니다. 받는 번호와 전송 내용은 이동통신사를 거쳐 받는 사람에게 전달됩니다. 기본 설정에서는 앱이 전송할 항목을 알림으로 안내하고, 이용자가 확인한 뒤 보내기를 눌러야 전송합니다. 프리미엄 이용자가 자동 전송을 켜면 조건이 맞을 때 전송하며, 메시지 앱에서 전송을 선택하면 받는 번호와 보낼 내용을 해당 메시지 앱에 넘깁니다. 이동통신 요금이 부과될 수 있습니다.</p>
-    <p>전화·문자에 따른 조건 확인과 전송은 앱을 열어 두지 않아도 동작할 수 있습니다. 알림 권한은 전송 확인과 결과 등을 안내하는 데 사용합니다. 권한은 Android 설정에서 관리할 수 있으며 문자 받기 권한을 허용하지 않아도 전화 기반 규칙은 사용할 수 있습니다.</p>
-
-    <h2>3. Google 광고 및 결제</h2>
+    <h2>1. 기기에서 처리하는 정보</h2>
+    <p>아래 정보는 기기 안에서 처리되고 앱 전용 저장 공간에 보관되며 개발자에게 전송되지 않습니다. 정보가 기기 밖으로 나가는 경우는 3절과 4절에, 보관 기간은 5절에 적었습니다.</p>
     <ul>
-      <li><strong>Google AdMob.</strong> Google 모바일 광고 SDK는 광고 제공·측정, 이용 분석과 부정 행위 방지를 위해 IP 주소(대략적 위치 추정에 사용될 수 있음), 광고 ID 및 해당되는 기타 기기·계정 식별자, 앱·광고 상호작용과 진단 정보를 Google에 전송할 수 있습니다. 앱은 전화번호, 통화 기록, 문자 본문, 연락처와 명함 내용을 광고 SDK에 제공하지 않습니다. 적용 지역에서는 Google의 동의 화면에서 광고 개인정보 설정을 선택할 수 있고, 환경설정에 표시되는 개인정보 옵션에서 선택을 변경할 수 있습니다. 광고 ID는 Android 설정에서 관리할 수 있습니다.</li>
-      <li><strong>Google Play.</strong> Google Play가 구독 결제를 처리합니다. 앱은 구독 상태와 구매 확인에 필요한 정보를 Google Play에서 받아 프리미엄 기능을 제공합니다. 부정 구매 방지를 위해 앱에서 Android 기기 식별자를 해시한 값을 구매 요청에 포함할 수 있습니다. 결제 수단 정보는 Google Play에서 처리합니다.</li>
-    </ul>
-    <p>광고 SDK 통신은 전송 중 암호화되며 Google이 처리하는 정보의 보관과 삭제에는 Google의 정책이 적용됩니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a> · <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google 서비스를 쓰는 앱의 데이터 처리</a></p>
-
-    <h2>4. 보관과 삭제</h2>
-    <ul>
-      <li>앱은 프로필, 명함 파일, 설정과 기록을 기기의 앱 전용 저장 공간에 보관합니다. 앱을 삭제하거나 Android 설정에서 앱 데이터를 지우면 그 공간에 남아 있는 데이터가 삭제됩니다.</li>
-      <li>전송 기록은 개별 또는 전체 삭제할 수 있습니다. 앱은 전송 기록을 정리할 때 설정한 보관 기간(30일·90일·무제한, 기본 90일)이 지났거나 최근 500건을 벗어난 완료 항목을 삭제합니다. 보낸 번호 목록은 별도로 보관되며 환경설정의 보안·개인정보 메뉴에서 초기화할 수 있습니다.</li>
-      <li>앱 데이터는 자동 클라우드 백업에서 제외합니다. Android에서 기기 간 직접 이전을 하면 앱 데이터베이스가 새 기기로 복사될 수 있습니다.</li>
-      <li>이용자가 직접 만드는 백업에는 프로필 정보, 문구, 전송 설정, 제외 번호, 전송 기록과 보낸 번호가 담깁니다. 사진, 명함 이미지와 vCard 파일은 백업에 포함되지 않습니다. 백업은 이용자가 고른 위치에 저장되며 그 위치가 클라우드 저장소라면 해당 서비스에서 관리됩니다. 앱을 삭제한 뒤에도 저장한 백업이나 이미 전송한 메시지는 각각의 위치에서 직접 관리해야 합니다.</li>
+      <li><strong>프로필과 명함.</strong> 이용자가 입력한 이름, 회사, 직함, 전화번호, 이메일, 웹사이트, 주소, 링크, 한 줄 소개와 사진 선택 창에서 고른 사진으로 프로필과 명함을 만들고, 이것으로 만든 명함 이미지와 연락처 파일(vCard)을 기기에 보관합니다.</li>
+      <li><strong>통화 정보(전화·통화 기록 권한).</strong> 통화가 끝날 때마다, 앱을 열어 두지 않아도 방금 끝난 통화 한 건의 상대 번호, 통화 종류(수신 통화·부재중 전화·거절한 전화·발신 통화), 통화 시간, 통화한 SIM을 확인해 명함 전송·다시 전화 일정·연락처 저장의 조건과 비교합니다. 기기의 통화 기록을 복사해 두지 않으며, 명함을 보냈는지 건너뛰었는지는 아래 '전송 기록'에 남을 수 있습니다. 일부 휴대전화는 긴 문자와 MMS를 보낼 때도 전화 권한이 필요합니다.</li>
+      <li><strong>받은 문자(문자 받기 권한).</strong> 이 권한을 허용하면 문자가 올 때마다, 앱을 열어 두지 않아도 보낸 번호와 내용을 읽어 '문자 메시지를 받았을 때' 전송 조건(키워드 포함)에 맞는지 확인합니다. '거부'·STOP 같은 수신거부 답장에는 명함을 보내지 않습니다. 받은 문자 내용은 이 확인에만 쓰고 저장하지 않습니다.</li>
+      <li><strong>연락처 확인(연락처 읽기 권한).</strong> 상대 번호가 연락처에 저장된 번호인지 번호 하나씩 확인하고, 저장된 이름을 알림과 전송 기록에 표시합니다. 문구에 {상대이름}을 넣으면 그 이름이 문구에 들어가 전송됩니다. '연락처 저장'이 같은 번호를 두 번 저장하지 않게 확인하는 데도 씁니다. 연락처 목록 전체를 읽거나 저장하지 않습니다. 전송 제외 번호나 수신차단 번호를 연락처에서 고르면, 연락처 선택 창에서 고른 번호만 앱에 저장됩니다.</li>
+      <li><strong>다시 전화 일정(캘린더 권한).</strong> 이 자동화를 켜면 일정을 넣을 수 있는 캘린더 목록(캘린더 이름, 계정 이름, 색 등)을 읽어 고르게 하고, 조건에 맞는 통화(기본: 연락처에 저장되지 않은 번호의 부재중 전화·거절한 전화)가 끝나면 고른 캘린더에 일정 한 건을 추가합니다. 일정에는 제목과 시작·종료 시각만 넣습니다. 제목은 기본으로 '다시 전화 · 오후 2:00 부재중'처럼 시각과 통화 종류만 적고, 이용자가 '제목에 상대 이름·번호 넣기'를 켠 경우에만 상대의 연락처 이름(없으면 번호)을 넣습니다. 캘린더에 있는 다른 일정은 읽지 않습니다. 고른 캘린더의 식별자, 이름, 계정 정보는 기기에 보관합니다.</li>
+      <li><strong>연락처 저장(연락처 쓰기 권한).</strong> 이 자동화를 켜면 조건에 맞는 통화(기본: 연결된 수신 통화·발신 통화)가 끝나고 그 통화에 명함을 보낼지 정한 뒤, 연락처에 저장되지 않은 번호만 새 연락처로 저장합니다. 새 연락처에는 '통화 고객 12/24'처럼 이름 앞말과 날짜로 만든 이름, 그 번호, 그룹('통화 고객')만 넣으며, 이름 앞말과 그룹은 바꿀 수 있습니다. 이미 저장된 번호는 저장하지 않습니다. 어느 연락처 계정에 저장될지는 휴대전화 설정에 따라 정해집니다.</li>
+      <li><strong>방해 금지(방해 금지 접근).</strong> 이 자동화를 켜고 휴대전화 설정에서 방해 금지 접근을 허용하면, 정한 요일·시간에 이 앱이 만든 방해 금지만 켜고 끕니다. 이용자가 직접 켠 방해 금지는 바꾸지 않고, 알림 내용은 읽지 않습니다.</li>
+      <li><strong>수신차단(전화 선별 앱 지정).</strong> 이 자동화를 켜고 이 앱을 휴대전화의 전화 선별 앱으로 지정하면, 전화가 걸려 올 때 휴대전화가 발신 번호를 앱에 넘기고, 앱은 기기 안에서 그 번호를 이용자가 지정한 번호·시간과 비교합니다. 일치하면 전화가 울리기 전에 거절하고, 그 번호와 시각만 기기에 하루 보관합니다. 이 기록은 그 통화에 명함 전송·다시 전화 일정·연락처 저장이 실행되지 않게 하는 데만 씁니다. 자동화 카드에 보이는 '최근 차단' 시각은 그 자동화를 지울 때까지 남습니다. 일치하지 않는 전화의 번호는 저장하지 않습니다.</li>
+      <li><strong>자동화 설정과 실행 기록.</strong> 자동화 종류, 켜짐 여부, 요일·시간, 이름, 수신차단 번호, 다시 전화 일정·연락처 저장의 설정(실행할 통화, 대상, 일정 시작·길이, 이름 앞말, 그룹, 캘린더)과 마지막 실행 결과를 보관합니다. 같은 통화에 같은 자동화가 두 번 실행되지 않도록 실행 기록(통화 기록 항목의 식별자 또는 번호를 되돌릴 수 없게 변환한 값, 만든 일정·연락처의 식별자, 시각)을 남깁니다.</li>
+      <li><strong>전송 기록.</strong> 명함을 보냈거나, 확인을 기다리거나, 건너뛰었거나, 보내지 못한 건의 상대 번호, 연락처 이름(있을 때), 통화·문자 종류, 보낸 문구, 시각, SIM, 통화 시간, 상태와 사유.</li>
+      <li><strong>보낸 번호 목록.</strong> '번호당 1회만 전송'을 위해 명함을 보낸 번호, 마지막 전송 시각, 전송 수단(SMS·MMS·메시지 앱)을 전송 기록과 따로 보관합니다.</li>
+      <li><strong>설정.</strong> 전송 시점, 전송 대상, 전송 방식, 전송 제외 번호, 문구, 전송 보류 시간, 앱 언어 등.</li>
     </ul>
 
-    <h2>5. 개인정보 문의</h2>
-    <p>개인정보 처리, 열람·정정·삭제에 관한 문의는 개발자 이은진(<a href="mailto:jo007ki@hanmail.net">jo007ki@hanmail.net</a>)에게 보내 주세요. 문의 이메일 주소와 내용은 문의에 답하고 후속 처리를 하는 데 사용하며 그 목적에 필요한 동안 보관합니다.</p>
-    <p>이 방침은 GitHub Pages에서 제공됩니다. GitHub는 페이지 제공과 보안을 위해 방문자의 IP 주소 등 접속 정보를 처리할 수 있습니다. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a></p>
-    <p>방침이 바뀌면 이 페이지에 변경 내용과 새 시행일을 게시합니다.</p>
+    <h2>2. 처리 목적</h2>
+    <ul>
+      <li>이용자가 정한 전송 시점·전송 대상·전송 방식에 따라 통화나 문자 뒤에 명함을 전송하기 위해</li>
+      <li>같은 번호에 반복해서 보내지 않고, 전송 제외 번호와 수신거부 답장을 지키기 위해</li>
+      <li>보낸 내용과 건너뛴 이유를 전송 기록으로 보여 주기 위해</li>
+      <li>이용자가 만든 자동화를 실행하기 위해 — 통화 뒤 캘린더에 다시 전화 일정 추가, 연락처에 저장되지 않은 번호 저장, 정한 시간에 방해 금지 켜고 끄기, 정한 시간에 지정한 번호의 전화 거절</li>
+      <li>수신차단으로 거절한 전화에 명함 전송·다시 전화 일정·연락처 저장이 실행되지 않게 하고, 같은 통화에 같은 자동화가 두 번 실행되지 않게 하기 위해</li>
+      <li>광고를 표시하고 프리미엄 구독을 제공하기 위해(4절)</li>
+    </ul>
+
+    <h2>3. 명함 전송(SMS/MMS)</h2>
+    <p>문자 보내기 권한은 이용자가 정한 문구와 고른 첨부(명함 이미지, 연락처 파일, 사진)를 조건에 맞는 통화·문자의 상대 번호로 SMS 또는 MMS로 보내는 데 씁니다. 앱이 직접 보내는 문자는 받는 번호와 전송 내용이 이동통신사를 거쳐 받는 사람에게 전달되며 개발자의 서버를 거치지 않습니다. 기본 전송 방식인 '확인 후 전송'에서는 이용자가 확인하고 [보내기]를 눌러야 전송됩니다. 프리미엄 이용자가 '자동 전송'을 고르면 조건이 맞을 때 확인 없이 보냅니다. '메시지 앱에서 전송'을 고르면 받는 번호와 보낼 내용을 기본 메시지 앱에 채워 열고, 이용자가 그 앱에서 전송을 누릅니다. 이때 전송과 전달 방식은 그 앱이 정합니다. 조건 확인과 전송은 앱을 열어 두지 않아도 동작할 수 있으며, 요금제에 따라 통신 요금이 부과될 수 있습니다.</p>
+
+    <h2>4. 기기 밖으로 나가는 정보</h2>
+    <p>앱은 개발자에게 아무 정보도 보내지 않습니다. 3절의 명함 전송과 5절의 백업 파일(이용자가 고른 위치에 저장) 외에 정보가 기기 밖으로 나가는 경우는 아래와 같습니다.</p>
+    <ul>
+      <li><strong>이용자 계정의 캘린더·연락처 동기화.</strong> '다시 전화 일정'이 일정을 넣은 캘린더나 '연락처 저장'이 만든 연락처가 Google 같은 온라인 계정과 연결돼 있으면, 휴대전화의 동기화 기능이 그 일정과 연락처를 계정 서버로 보낼 수 있습니다. 이 동기화는 휴대전화와 이용자가 쓰는 계정 서비스가 하며, 그 서비스의 개인정보처리방침이 적용됩니다. 개발자는 이 정보를 받지 않습니다. 기본 일정 제목에는 시각과 통화 종류만 들어가고, '제목에 상대 이름·번호 넣기'를 켠 경우에만 상대의 이름이나 번호가 일정과 함께 동기화될 수 있습니다(켤 때 앱 안에서 따로 안내합니다). 저장한 연락처에 들어간 상대 번호도 연락처 계정과 동기화될 수 있습니다. 공유 캘린더를 고르면 공유받은 사람도 일정을 볼 수 있습니다. 원하지 않으면 온라인 계정과 동기화되지 않는 캘린더를 고르거나, 휴대전화 설정에서 해당 계정의 동기화를 끄세요.</li>
+      <li><strong>Google AdMob(광고).</strong> 앱은 Google AdMob 광고를 표시하며, 프리미엄에서는 배너 광고만 표시됩니다. Google 모바일 광고 SDK(광고 SDK)는 광고 표시·성과 측정, 이용 분석, 부정 행위 방지를 위해 정보를 Google에 보낼 수 있습니다. 보내는 정보는 IP 주소(대략적 위치 추정에 쓰일 수 있음), 광고 ID와 앱 세트 ID 같은 기기 식별자(해당하는 경우 기기에 로그인한 계정과 관련된 식별자 포함), 앱 실행·탭·동영상 보기 같은 상호작용, 충돌 기록·앱 실행 시간 같은 진단 정보입니다. 앱은 전화번호, 통화 기록, 문자 내용, 연락처, 캘린더, 명함 내용을 광고 SDK에 제공하지 않습니다. 유럽 경제 지역(EEA)·영국·스위스처럼 동의가 필요한 지역에서는 광고를 요청하기 전에 Google의 동의 화면에서 광고 개인정보 설정을 고르게 하며, 그 선택은 환경설정 &gt; 프리미엄·광고의 '개인정보 옵션'에서 바꿀 수 있습니다. 광고 ID는 기기 설정에서 재설정하거나 삭제할 수 있습니다.</li>
+      <li><strong>Google Play(결제·앱 평가).</strong> 프리미엄 구독 결제는 Google Play가 처리하며, 앱과 개발자는 카드 번호 같은 결제 수단 정보를 받지 않습니다. 앱은 구독 상태와 구매 확인 정보를 Google Play에서 받아 프리미엄 기능을 제공합니다. 부정 구매를 막기 위해 기기 식별자(ANDROID_ID)를 되돌릴 수 없게 변환(SHA-256 해시)한 값을 구매 요청에 넣어 Google Play에 전달합니다. 앱 평가 요청 창은 Google Play가 표시하며, 앱은 이용자가 평가했는지나 평가 내용을 받지 않습니다.</li>
+    </ul>
+    <p>앱에는 위 광고 SDK 말고는 충돌 보고나 이용 분석 도구가 켜져 있지 않습니다. Google이 처리하는 정보의 보관과 삭제에는 Google의 정책이 적용됩니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a> · <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google 서비스를 쓰는 앱의 데이터 처리</a></p>
+
+    <h2>5. 보관 기간과 삭제</h2>
+    <ul>
+      <li>앱은 프로필, 명함 파일, 설정, 전송 기록, 자동화 설정을 기기의 앱 전용 저장 공간에 보관합니다. 앱을 삭제하거나 Android 설정에서 앱 데이터를 지우면 그 공간의 데이터가 삭제됩니다.</li>
+      <li>전송 기록은 개별 또는 전체 삭제할 수 있습니다. 앱은 전송 기록을 정리할 때 설정한 보관 기간(30일·90일·무제한, 기본 90일)이 지났거나 최근 500건을 넘은 완료 항목을 삭제합니다.</li>
+      <li>보낸 번호 목록은 전송 기록을 지워도 남으며, 환경설정 &gt; 보안·개인정보의 '보낸 번호 목록 초기화'로 지울 수 있습니다.</li>
+      <li>자동화 설정은 이용자가 지우거나 앱을 삭제할 때까지 남습니다. 실행 기록은 7일, 최대 500건까지만 두고, 수신차단이 거절한 전화의 번호와 시각은 하루만 둡니다(자동화 카드의 '최근 차단' 시각은 그 자동화를 지울 때까지 남습니다). 기간이 지난 기록은 앱이 정리할 때 삭제하며, 휴대전화의 절전 상태에 따라 삭제가 조금 늦어질 수 있습니다.</li>
+      <li>다시 전화 일정과 연락처 저장을 실행하는 동안에는 그 통화의 번호와 연락처 이름을 앱 전용 예약 작업 저장소에 잠시 넣으며, 작업이 끝나고 하루쯤 지나면 지워집니다.</li>
+      <li>자동화를 끄거나 지워도 이미 만든 일정과 저장한 연락처는 남고, 앱을 삭제해도 남습니다. 캘린더 앱과 연락처 앱에서 직접 지워 주세요. 수신차단을 지워도 전화 선별 앱 지정은 그대로 남으며, 휴대전화 설정의 기본 앱에서 바꿀 수 있습니다.</li>
+      <li>이용자가 직접 만드는 백업 파일에는 프로필, 명함 설정, 문구, 전송 설정, 환경설정, 전송 제외 번호, 전송 기록, 보낸 번호 목록, 자동화 설정(고른 캘린더의 이름·계정 정보와 수신차단 번호 포함)이 담기고, 사진·명함 이미지·연락처 파일은 담기지 않습니다. 백업은 이용자가 고른 위치에 저장되고 앱을 삭제해도 지워지지 않으며, 그 위치가 클라우드 저장소라면 해당 서비스가 관리합니다. 백업에서 복원한 자동화는 꺼진 채로 들어옵니다. 필요 없는 백업 파일은 직접 지워 주세요.</li>
+      <li>앱 데이터는 자동 클라우드 백업에서 제외됩니다. Android의 기기 간 직접 이전(케이블 연결 등)을 하면 앱 데이터베이스(프로필, 전송 기록, 보낸 번호 목록, 자동화 설정 등)가 새 기기로 복사될 수 있으며, 옮겨진 자동화는 모두 꺼진 채로 시작합니다.</li>
+      <li>이미 보낸 메시지, 동기화된 일정·연락처, Google이 처리한 정보는 각각 받는 사람의 기기, 해당 계정 서비스, Google의 정책에 따라 관리됩니다.</li>
+    </ul>
+
+    <h2>6. 앱이 요청하는 권한</h2>
+    <ul>
+      <li><strong>전화(READ_PHONE_STATE).</strong> 통화가 끝난 시점과 통화한 SIM 확인, 일부 휴대전화에서 긴 문자·MMS 전송.</li>
+      <li><strong>통화 기록(READ_CALL_LOG).</strong> 방금 끝난 통화의 상대 번호·종류·통화 시간 확인. 명함 전송, 다시 전화 일정, 연락처 저장이 이 정보에서 시작하며, 수신차단에는 쓰지 않습니다.</li>
+      <li><strong>문자 보내기(SEND_SMS).</strong> 명함을 SMS/MMS로 전송.</li>
+      <li><strong>문자 받기(RECEIVE_SMS).</strong> '문자 메시지를 받았을 때' 전송의 조건 확인. 허용하지 않아도 통화 기반 전송과 자동화는 동작합니다.</li>
+      <li><strong>연락처 읽기(READ_CONTACTS).</strong> 저장된 번호인지 번호 하나씩 확인, 이름 표시, 연락처 저장의 중복 확인. Android 11 이상에서는 연락처에 저장된 번호도 수신차단할 수 있게 합니다. 전송 대상을 '모든 번호'로 하면 명함 전송에는 필요 없습니다.</li>
+      <li><strong>연락처 쓰기(WRITE_CONTACTS).</strong> '연락처 저장'을 켰을 때만, 연락처에 저장되지 않은 번호 저장.</li>
+      <li><strong>캘린더(READ_CALENDAR, WRITE_CALENDAR).</strong> '다시 전화 일정'을 켰을 때만, 캘린더 목록을 읽고 고른 캘린더에 일정 추가.</li>
+      <li><strong>방해 금지 접근(휴대전화 설정에서 허용).</strong> '방해 금지'를 켰을 때만, 이 앱의 방해 금지를 켜고 끔. 알림 내용은 읽지 않습니다.</li>
+      <li><strong>전화 선별 앱 지정(시스템 역할 요청).</strong> '수신차단'을 켰을 때만, 지정한 번호의 전화를 거절. 같은 역할을 쓰던 다른 앱(발신번호 표시·스팸 앱 등)의 차단은 멈춥니다.</li>
+      <li><strong>알림(POST_NOTIFICATIONS).</strong> 명함 전송 확인과 결과, 보류한 전송, 권한·앱 실행 안내, 자동화 실행 중 표시.</li>
+      <li><strong>부팅 완료(RECEIVE_BOOT_COMPLETED)·배터리 최적화 제외 요청(REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).</strong> 휴대전화를 다시 켠 뒤 방해 금지 일정과 예약 작업을 다시 맞추고, 이용자가 허용하면 절전 상태에서 통화 감지·전송·방해 금지 전환이 늦어지는 것을 줄입니다.</li>
+      <li><strong>인터넷·네트워크 상태·광고 ID.</strong> 광고(Google AdMob)와 광고 동의 화면에 씁니다.</li>
+      <li><strong>그 밖의 일반 권한.</strong> Google Play 결제, 예약 작업, 광고 SDK 등 앱에 들어 있는 라이브러리가 선언한 일반 권한도 앱을 설치할 때 함께 허용됩니다. 결제(BILLING), 작업하는 동안 절전 상태 진입 막기(WAKE_LOCK), 포그라운드 서비스(FOREGROUND_SERVICE), 광고 서비스(ACCESS_ADSERVICES_AD_ID·ATTRIBUTION·TOPICS), 설치 출처 확인(BIND_GET_INSTALL_REFERRER_SERVICE)입니다.</li>
+    </ul>
+    <p>실행 중에 묻는 권한과 휴대전화 설정의 접근 허용은 요청하기 전에 앱 안에서 용도를 먼저 안내하며, 기기 설정에서 언제든 철회할 수 있습니다. 권한을 허용하지 않거나 철회하면 그 권한이 필요한 기능만 동작하지 않습니다. 자동화는 권한 없이도 저장되며 '권한 필요'로 표시됩니다.</p>
+
+    <h2>7. 이용자의 선택과 권리</h2>
+    <p>개발자는 서버에 이용자의 정보를 보관하지 않으므로, 앱에 저장된 정보는 이용자가 앱에서 직접 확인·수정·삭제할 수 있습니다(프로필 편집, 전송 기록 삭제, 보낸 번호 목록 초기화, 자동화 끄기·삭제, 앱 데이터 지우기, 앱 삭제). 앱이 만든 일정과 연락처는 캘린더 앱과 연락처 앱에서, 전화 선별 앱 지정은 휴대전화 설정의 기본 앱에서, 방해 금지 접근과 권한은 휴대전화 설정에서 바꾸거나 해제할 수 있습니다. 광고 관련 선택은 기기의 광고 ID 설정과 앱의 '개인정보 옵션'(표시되는 지역)에서 관리할 수 있습니다. 개인정보의 열람·정정·삭제나 처리 정지에 관한 문의는 10절의 연락처로 보내 주세요. 개발자는 이용자의 앱 데이터를 갖고 있지 않으므로, 기기 안의 데이터는 위 방법으로 직접 지워야 합니다.</p>
+
+    <h2>8. 아동</h2>
+    <p>이 앱은 아동을 대상으로 하지 않으며, 개발자는 아동의 개인정보를 알면서 처리하지 않습니다.</p>
+
+    <h2>9. 안전성 확보</h2>
+    <p>앱 데이터는 다른 앱이 접근할 수 없는 앱 전용 저장 공간에 보관되고, 자동 클라우드 백업에서 제외되며, 개발자 서버로 전송되지 않습니다. 명함 파일을 문자 전송이나 메시지 앱에 넘길 때는 그 파일에만 임시 접근을 허용합니다. 실행 기록에는 상대 번호를 그대로 남기지 않습니다. Google AdMob과 Google Play로 가는 정보는 전송 중 암호화됩니다. 휴대전화의 화면 잠금 등 기기 보안 설정은 이용자가 관리해 주세요.</p>
+
+    <h2>10. 개인정보 문의</h2>
+    <p>개인정보 보호책임자는 개발자 이은진입니다. 개인정보 처리와 열람·정정·삭제에 관한 문의는 <a href="mailto:jo007ki@hanmail.net">jo007ki@hanmail.net</a>으로 보내 주세요. 문의 이메일 주소와 내용은 문의에 답하고 후속 처리를 하는 데만 쓰며, 그 목적에 필요한 동안 보관합니다.</p>
+    <p>이 방침은 GitHub Pages에서 제공됩니다. GitHub는 페이지 제공과 보안을 위해 방문자의 IP 주소 등 접속 정보를 처리할 수 있습니다. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a> · 이용 조건은 <a href="https://hongki-jo.github.io/policy/profile_sender_terms.html">서비스 약관</a>에서 확인할 수 있습니다.</p>
+
+    <h2>11. 방침의 변경</h2>
+    <p>방침을 바꾸면 이 페이지에 변경 내용과 새 시행일을 게시합니다. 이번 판(2026년 12월 25일)은 자동화 규칙 4종과 관련 권한, 계정 동기화, 보관 기간을 더해 2026년 11월 20일 판을 대신합니다.</p>
   </section>
 
   <section id="en" lang="en" aria-labelledby="en-title">
-    <h1 id="en-title">Gratis Auto Business Card Privacy Policy</h1>
-    <p class="meta">Android app · <code>com.joara.profilesender</code><br>
-    Developer: Eunjin Lee (eunjin.lee) · Effective <time datetime="2026-11-20">November 20, 2026</time></p>
-    <p>This app helps you send your business card after calls or texts that match the rules you set. The app has no account creation or sign-in. Your profile, call and text information, contact lookup results and send history are processed for app features on your device and are not sent to a developer server.</p>
+    <h1 id="en-title">Auto Business Card: Automation Privacy Policy</h1>
+    <p class="meta">Developer Eunjin Lee (eunjin.lee) · Effective <time datetime="2026-12-25">December 25, 2026</time><br>
+    Android · <code>com.joara.profilesender</code></p>
+    <p>Auto Business Card: Automation (the "app") is an Android app that sends your business card by text after calls or texts and runs the automation rules you create: adding call-back events to your calendar, saving contacts, turning on Do Not Disturb and blocking calls. This policy explains what the app accesses, where it keeps it and what leaves your device. The app has no sign-up or sign-in, and the developer runs no server for it.</p>
 
-    <h2>1. Information processed on your device and why</h2>
+    <h2>Summary</h2>
     <ul>
-      <li><strong>Profile and business card.</strong> The app uses your name, company, job title, phone number, email, website, address, links, introduction and any photo you select to create and keep your profile and business card. You can create a card image and a contact file (vCard).</li>
-      <li><strong>Phone and call log.</strong> With the phone permission, the app detects when a call ends and identifies the SIM. With the call log permission, it checks the other phone number, call type and duration of the call that just ended against your sending rules. It does not copy your entire call log. Some devices also require the phone permission to send long texts and MMS.</li>
-      <li><strong>Incoming texts.</strong> When you grant the receive SMS permission and turn on sending after a text, the app checks the sender's number and message body against your sending rules and configured keywords. The incoming message body is discarded after processing and is not transmitted.</li>
-      <li><strong>Contacts.</strong> With the contacts permission, the app checks individual phone numbers to see if they are saved and to display the contact name. It can save a selected contact's number when you add it to your excluded numbers.</li>
-      <li><strong>Send history and settings.</strong> The app can record the other number, the contact name if available, the call or text type, the message prepared for sending, the time, SIM, call duration, send status and reason. It keeps sent numbers, last send times and sending methods separately to limit repeat sends. Your settings, such as sending rules, excluded numbers and message templates, stay on your device.</li>
+      <li>Call details, received texts, contacts, your profile, send history and automation settings are processed and kept on your device and are not sent to the developer.</li>
+      <li>Your card is sent to people who match the conditions you set, by SMS/MMS through your mobile carrier or through the messaging app you choose. By default nothing is sent until you confirm it ("Confirm before sending", section 3).</li>
+      <li>Events and contacts created by Call-back event and Save contacts are stored in your phone's calendar and contacts. If those belong to an online account such as Google, your phone may sync them to that account; the developer does not receive them (section 4).</li>
+      <li>Apart from sending your card, account sync and backup files you save yourself (section 5), the only information that leaves your device is what advertising (Google AdMob) and Google Play billing and ratings need. Phone numbers, call logs, message text, contacts, calendars and card contents are never given to the ads SDK (section 4).</li>
     </ul>
 
-    <h2>2. Sending your card</h2>
-    <p>The send SMS permission lets the app send the message you configured, along with any selected card image, contact file or photo, by SMS or MMS. The recipient's number and the outgoing content pass through your mobile carrier to the recipient. By default, the app notifies you that a card is waiting and sends it after you review it and tap Send. Premium users can enable automatic sending for matching events. If you choose to send from a messaging app, the recipient's number and outgoing content are passed to that app. Carrier charges may apply.</p>
-    <p>Call and text rules can work when the app is closed. The notification permission lets the app show confirmation prompts and results. You can manage permissions in Android settings. Call-based rules can still work if you decline the receive SMS permission.</p>
-
-    <h2>3. Google advertising and billing</h2>
+    <h2>1. Information processed on your device</h2>
+    <p>The following is processed on your device, kept in the app's private storage and not sent to the developer. Sections 3 and 4 describe when information leaves your device, and section 5 how long it is kept.</p>
     <ul>
-      <li><strong>Google AdMob.</strong> The Google Mobile Ads SDK may send Google your IP address, which may be used to estimate approximate location, advertising ID and other applicable device or account identifiers, app and ad interactions, and diagnostics. Google uses these for ad delivery and measurement, analytics and fraud prevention. The app does not give the ads SDK phone numbers, call logs, message bodies, contacts or card contents. In applicable regions, you can choose your ad privacy settings in Google's consent form and change your choice under Privacy options in the app's settings when shown. You can manage your advertising ID in Android settings.</li>
-      <li><strong>Google Play.</strong> Google Play processes subscription payments. The app receives subscription status and purchase verification information from Google Play to provide Premium features. A purchase request may include a hashed Android device identifier to help prevent fraud. Google Play handles payment method details.</li>
-    </ul>
-    <p>Ad SDK traffic is encrypted in transit. Google applies its own retention and deletion policies to the information it processes. <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from apps that use its services</a></p>
-
-    <h2>4. Retention and deletion</h2>
-    <ul>
-      <li>The app keeps profiles, card files, settings and history in app-private storage on your device. Uninstalling the app or clearing its data in Android settings deletes data still in that storage.</li>
-      <li>You can delete individual send history entries or clear the history. When the app trims history, it removes completed entries outside your configured retention period (30 days, 90 days or no time limit, with 90 days as the default) or beyond the latest 500 entries. Sent numbers are stored separately and can be cleared under Security &amp; privacy in Settings.</li>
-      <li>App data is excluded from automatic cloud backup. Android may copy the app database during a direct device-to-device transfer.</li>
-      <li>Backups you create include profile details, message templates, sending settings, excluded numbers, send history and sent numbers. Backups exclude photos, card images and vCard files. You choose where to save the backup. If you choose cloud storage, that provider handles the backup. Manage saved backups and copies of sent messages where they reside, including after uninstalling the app.</li>
+      <li><strong>Profile and card.</strong> The app uses the name, company, job title, phone numbers, email, website, address, links and one-line intro you enter, and any photo you pick in the photo picker, to create your profile and card, and keeps the card image and contact file (vCard) made from them on your device.</li>
+      <li><strong>Call details (Phone and Call log permissions).</strong> Each time a call ends, even when the app isn't open, the app checks the number, type (answered, missed, declined or outgoing), duration and SIM of the call that just ended and compares them with your conditions for card sending, Call-back event and Save contacts. It does not copy your call log. Whether your card was sent or skipped may be recorded in the send history below. Some phones also require the Phone permission to send long texts and MMS.</li>
+      <li><strong>Received texts (Receive SMS permission).</strong> If you allow this permission, each time a text arrives, even when the app isn't open, the app reads the sender's number and the message text to check whether they match your "When I receive a text message" conditions, including keywords. Opt-out replies such as STOP never get your card. The message text is used only for this check and is not stored.</li>
+      <li><strong>Contact lookup (Contacts read permission).</strong> The app checks one number at a time to see whether it is saved in your contacts and shows the saved name in notifications and the send history. If your message uses {contact}, that name is filled into the message you send. It also uses this check so Save contacts doesn't save the same number twice. It never reads or stores your whole contact list. When you pick an excluded number or a call blocking number from your contacts, only the number you pick in the contact picker is stored in the app.</li>
+      <li><strong>Call-back event (Calendar permission).</strong> With this automation on, the app reads the list of calendars you can add events to (calendar name, account name, color and similar details) so you can pick one. After a matching call ends (by default, a missed or declined call from a number not saved in your contacts), it adds one event to that calendar. The event holds only a title and start and end times. By default the title has only the time and call type, such as "Call back · Missed call at 2:00 PM"; the other person's contact name (or the number if there is no name) is added only if you turn on "Put the name or number in the title". The app does not read other events in your calendar. The chosen calendar's ID, name and account details are kept on the device.</li>
+      <li><strong>Save contacts (Contacts write permission).</strong> With this automation on, after a matching call ends (by default, a connected call you answered or made) and the app has decided whether to send your card for that call, the app saves the number as a new contact only if it isn't already saved. The new contact holds only a name made of a prefix and the date, such as "Customer call 12/24", the number and a group ("Customer calls"); you can change the prefix and group. Numbers already saved are not saved again. Which contacts account the contact goes to depends on your phone's settings.</li>
+      <li><strong>Do Not Disturb (Do Not Disturb access).</strong> With this automation on and Do Not Disturb access allowed in your phone settings, the app turns only its own Do Not Disturb on and off on the days and at the times you set. It does not change Do Not Disturb you turned on yourself and does not read notification content.</li>
+      <li><strong>Call blocking (call screening app).</strong> With this automation on and the app set as your phone's call screening app, your phone passes the caller's number to the app when a call comes in, and the app compares it on the device with the number and times you set. If they match, the call is declined before it rings, and only that number and the time are kept on the device for one day. This record is used only so that card sending, Call-back event and Save contacts don't run for that call. The "Last blocked" time shown on the automation card stays until you delete that automation. Numbers of calls that don't match are not stored.</li>
+      <li><strong>Automation settings and run log.</strong> The type, on/off state, days, times and name of each automation, the call blocking number, the Call-back event and Save contacts settings (which calls, who, event start and length, name prefix, group, calendar) and the last result. To keep the same automation from running twice for the same call, the app keeps a run log (the call log entry ID or a one-way transformed value of the number, the ID of the event or contact it created, and the time).</li>
+      <li><strong>Send history.</strong> For cards that were sent, are waiting for confirmation, were skipped or could not be sent: the other number, contact name (if saved), call or text type, the message sent, time, SIM, call duration, status and reason.</li>
+      <li><strong>Sent numbers.</strong> For "Send once per number", the numbers your card was sent to, the last send time and the channel (SMS, MMS or messaging app), kept separately from the send history.</li>
+      <li><strong>Settings.</strong> When to send, who to send to, sending mode, excluded numbers, messages, sending hold time, app language and similar settings.</li>
     </ul>
 
-    <h2>5. Privacy contact</h2>
-    <p>For questions or requests about accessing, correcting or deleting personal information, contact the developer, Eunjin Lee, at <a href="mailto:jo007ki@hanmail.net">jo007ki@hanmail.net</a>. The developer uses your email address and inquiry to respond and handle follow-up, and keeps them for as long as needed for that purpose.</p>
-    <p>This policy is hosted on GitHub Pages. GitHub may process connection data such as visitors' IP addresses to serve and secure the site. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></p>
-    <p>Changes to this policy and the new effective date will be published on this page.</p>
+    <h2>2. Purposes</h2>
+    <ul>
+      <li>To send your business card after calls or texts according to the timing, recipients and sending mode you set</li>
+      <li>To avoid sending to the same number repeatedly and to respect excluded numbers and opt-out replies</li>
+      <li>To show what was sent and why something was skipped</li>
+      <li>To run the automations you create: adding a call-back event after a call, saving numbers not saved in your contacts, turning Do Not Disturb on and off at set times, and declining calls from a number you set during set times</li>
+      <li>To keep card sending, call-back events and contact saving from running for a call that call blocking declined, and to keep an automation from running twice for the same call</li>
+      <li>To show ads and provide the Premium subscription (section 4)</li>
+    </ul>
+
+    <h2>3. Sending your card (SMS/MMS)</h2>
+    <p>The Send SMS permission lets the app send the message you set up, with any attachment you chose (card image, contact file, photo), by SMS or MMS to the number of a call or text that matches your conditions. When the app sends a text itself, the recipient's number and the content pass through your mobile carrier to the recipient and never go through a developer server. With the default mode, "Confirm before sending", nothing is sent until you confirm and tap Send. If a Premium user chooses "Send automatically", the card is sent without asking when conditions match. With "Send from messaging app", the recipient and content are filled into your default messaging app, you tap send there, and that app delivers it in its own way. Checking conditions and sending can work when the app isn't open. Your carrier may charge for messages under your plan.</p>
+
+    <h2>4. Information that leaves your device</h2>
+    <p>The app sends no information to the developer. Apart from sending your card (section 3) and backup files you save where you choose (section 5), information leaves your device only in these cases:</p>
+    <ul>
+      <li><strong>Calendar and contacts sync in your accounts.</strong> If the calendar that receives call-back events, or the contacts created by Save contacts, belong to an online account such as Google, your phone's sync may send those events and contacts to that account's servers. That sync is done by your phone and your account service, and that service's privacy policy applies. The developer does not receive this information. By default an event title holds only the time and call type; the other person's name or number goes into the title, and may sync with it, only if you turn on "Put the name or number in the title" (the app explains this when you turn it on). The number in a saved contact may also sync with your contacts account. If you pick a shared calendar, the people it is shared with can see the event. If you don't want this, pick a calendar that doesn't sync with an online account, or turn off sync for that account in your phone settings.</li>
+      <li><strong>Google AdMob (advertising).</strong> The app shows Google AdMob ads; with Premium only banner ads appear. The Google Mobile Ads SDK (the ads SDK) may send information to Google to show and measure ads, for analytics and to prevent fraud. This information is your IP address (which may be used to estimate approximate location), device identifiers such as the advertising ID and app set ID (and, where applicable, identifiers related to accounts signed in on the device), interactions such as app launches, taps and video views, and diagnostic information such as crash logs and app launch time. The app never gives the ads SDK phone numbers, call logs, message text, contacts, calendars or card contents. In regions where consent is required, such as the EEA, the UK and Switzerland, you choose your ad privacy settings in Google's consent form before ads are requested, and you can change your choice under Settings &gt; Premium &amp; ads &gt; Privacy options. You can reset or delete your advertising ID in your device settings.</li>
+      <li><strong>Google Play (billing and ratings).</strong> Google Play processes Premium subscription payments; the app and the developer never receive your card number or other payment details. The app receives subscription status and purchase verification from Google Play to provide Premium. To help prevent fraudulent purchases, the app adds a one-way hash (SHA-256) of the device identifier (ANDROID_ID) to purchase requests sent to Google Play. The rating prompt is shown by Google Play, and the app is not told whether or how you rated it.</li>
+    </ul>
+    <p>Apart from the ads SDK above, no crash-reporting or analytics tool is turned on in the app. Google's own retention and deletion policies apply to the information it processes. <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from apps that use its services</a></p>
+
+    <h2>5. Retention and deletion</h2>
+    <ul>
+      <li>The app keeps your profile, card files, settings, send history and automation settings in app-private storage on your device. Uninstalling the app or clearing its data in Android settings deletes the data in that storage.</li>
+      <li>You can delete send history entries one by one or all at once. When the app trims history, it deletes completed entries older than your retention period (30 days, 90 days or no limit; 90 days by default) or beyond the latest 500.</li>
+      <li>Sent numbers stay after you delete history; clear them with Settings &gt; Security &amp; privacy &gt; Reset sent numbers.</li>
+      <li>Automation settings stay until you delete them or uninstall the app. The run log keeps at most 7 days and 500 entries, and the number and time of a call declined by call blocking are kept for one day (the "Last blocked" time on the automation card stays until you delete that automation). Expired records are deleted when the app cleans up, which battery saving on your phone can delay a little.</li>
+      <li>While Call-back event or Save contacts runs, the call's number and contact name are put briefly into the app's own scheduled-work storage and are cleared about a day after the work finishes.</li>
+      <li>Turning off or deleting an automation keeps the events and contacts it already created, and so does uninstalling the app. Delete them in your calendar and contacts apps. Deleting a call blocking automation does not change your call screening app; change it in your phone's Default apps settings.</li>
+      <li>Backup files you create hold your profile, card settings, messages, sending settings, app settings, excluded numbers, send history, sent numbers and automation settings (including the chosen calendar's name and account details and the call blocking number). Photos, card images and contact files are not included. Backups are saved where you choose and are not deleted when you uninstall the app; if you choose cloud storage, that service manages the file. Automations restored from a backup come back switched off. Delete backup files you no longer need.</li>
+      <li>App data is excluded from automatic cloud backup. A direct device-to-device transfer in Android (for example, by cable) may copy the app database (profile, send history, sent numbers, automation settings and so on) to the new phone, and the copied automations all start switched off.</li>
+      <li>Messages already sent, synced events and contacts, and information processed by Google are managed by the recipient's device, the account service and Google's policies respectively.</li>
+    </ul>
+
+    <h2>6. Permissions</h2>
+    <ul>
+      <li><strong>Phone (READ_PHONE_STATE).</strong> Detect when a call ends and which SIM was used; on some phones, send long texts and MMS.</li>
+      <li><strong>Call log (READ_CALL_LOG).</strong> Read the number, type and duration of the call that just ended. Card sending, Call-back event and Save contacts start from this; call blocking does not use it.</li>
+      <li><strong>Send SMS (SEND_SMS).</strong> Send your card by SMS/MMS.</li>
+      <li><strong>Receive SMS (RECEIVE_SMS).</strong> Check conditions for "When I receive a text message". Call-based sending and automations work without it.</li>
+      <li><strong>Contacts read (READ_CONTACTS).</strong> Check one number at a time to see whether it is saved, show its name, and keep Save contacts from saving a number twice. On Android 11 or later it also lets call blocking work for numbers saved in your contacts. Not needed for card sending when you send to "All numbers".</li>
+      <li><strong>Contacts write (WRITE_CONTACTS).</strong> Only with Save contacts on: save numbers not saved in your contacts.</li>
+      <li><strong>Calendar (READ_CALENDAR, WRITE_CALENDAR).</strong> Only with Call-back event on: read your calendar list and add events to the calendar you pick.</li>
+      <li><strong>Do Not Disturb access (allowed in phone settings).</strong> Only with Do Not Disturb on: turn the app's own Do Not Disturb on and off. Notification content is not read.</li>
+      <li><strong>Call screening app (system role request).</strong> Only with Call blocking on: decline calls from the number you set. Blocking by other apps that used the same role (such as caller ID and spam apps) stops.</li>
+      <li><strong>Notifications (POST_NOTIFICATIONS).</strong> Card confirmations and results, held sends, permission and app reminders, and a notice while automations run.</li>
+      <li><strong>Boot completed (RECEIVE_BOOT_COMPLETED) and battery optimization exemption request (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).</strong> Restore Do Not Disturb schedules and scheduled work after a restart and, if you allow it, reduce delays in call detection, sending and Do Not Disturb changes while the phone saves power.</li>
+      <li><strong>Internet, network state and advertising ID.</strong> Used for ads (Google AdMob) and the ad consent form.</li>
+      <li><strong>Other ordinary permissions.</strong> Libraries in the app, such as Google Play billing, scheduled work and the ads SDK, also declare ordinary permissions that are granted when you install the app: billing (BILLING), keeping the phone from sleeping while work finishes (WAKE_LOCK), foreground service (FOREGROUND_SERVICE), ad services (ACCESS_ADSERVICES_AD_ID, ATTRIBUTION, TOPICS) and install referrer (BIND_GET_INSTALL_REFERRER_SERVICE).</li>
+    </ul>
+    <p>Before asking for a runtime permission or an access setting in your phone settings, the app explains its purpose in the app, and you can revoke any of them in your device settings at any time. If you decline or revoke one, only the features that need it stop working. Automations are still saved without permission and show "Permission needed".</p>
+
+    <h2>7. Your choices and rights</h2>
+    <p>Because the developer keeps none of your information on a server, you can view, edit and delete the data stored by the app directly in the app (edit your profile, delete history, reset sent numbers, turn off or delete automations, clear app data, uninstall). Events and contacts the app created can be deleted in your calendar and contacts apps, the call screening app can be changed in your phone's Default apps settings, and Do Not Disturb access and permissions can be changed in your phone settings. Ad choices can be managed in your device's advertising ID settings and the app's Privacy options (in regions where it is shown). For questions about accessing, correcting or deleting personal information, or about stopping its processing, use the contact in section 10. Because the developer holds none of your app data, data on your device must be deleted in the ways above.</p>
+
+    <h2>8. Children</h2>
+    <p>The app is not directed at children, and the developer does not knowingly process children's personal information.</p>
+
+    <h2>9. Security</h2>
+    <p>App data is kept in the app's private storage, which other apps cannot access; it is excluded from automatic cloud backup and is not sent to a developer server. When a card file is handed to the messaging system or a messaging app, temporary access is granted to that file only. The run log does not keep the other person's number as is. Information sent to Google AdMob and Google Play is encrypted in transit. Please protect your phone with a screen lock and other device security settings.</p>
+
+    <h2>10. Privacy contact</h2>
+    <p>The person responsible for privacy is the developer, Eunjin Lee. For questions or requests about the processing, access, correction or deletion of personal information, email <a href="mailto:jo007ki@hanmail.net">jo007ki@hanmail.net</a>. The developer uses your email address and inquiry only to respond and follow up, and keeps them for as long as needed for that purpose.</p>
+    <p>This policy is hosted on GitHub Pages. GitHub may process connection data such as visitors' IP addresses to serve and secure the site. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a> · For the conditions of use, see the <a href="https://hongki-jo.github.io/policy/profile_sender_terms.html">Terms of Service</a>.</p>
+
+    <h2>11. Changes</h2>
+    <p>If this policy changes, the changes and the new effective date will be published on this page. This version (December 25, 2026) adds the four automation rules, their permissions, account sync and retention periods, and replaces the version of November 20, 2026.</p>
   </section>
 </main>
 </body>
